@@ -11,7 +11,9 @@ download boost1.51
 
 $./bootstrap.sh --prefix=path/to/installation/prefix 
 
-$./b2 install * Compile duduplus 
+$./b2 install 
+
+* Compile duduplus 
 
 Edit your Makefile. 
 

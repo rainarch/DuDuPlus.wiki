@@ -55,7 +55,7 @@ Edit your Makefile.
 
 Oldline: CXXFLAGS = -std=c++0x -O3 
 
-Newline: CXXFLAGS = -std=c++0x -O3 -Ipath/to/yourHOMEBOOST/ -Lpath/to/yourHOMEBOOST/lib 
+Newline: CXXFLAGS = -std=c++0x -O3 -Ipath/to/yourHOMEBOOST/include -Lpath/to/yourHOMEBOOST/lib 
 
 $ make
 

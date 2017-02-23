@@ -40,8 +40,13 @@ A: try the following ways:
 ## Boost
 If you do not have lib Boost installed, follow the steps described below
 
+### One Step in Ubuntu
+
+$sudo apt-get install libboost-dev
+
+### Step by Step
 Steps: 
-* Install 
+* Install Boost 
 
 download boost1.51 
 

@@ -1,4 +1,6 @@
-Welcome to the DuDuPlus wiki!  The introduction of DuDuPlus at [LINK](https://github.com/rainarch/DuDuPlus/wiki/Introduction-of-DuDuPlus) 
+Welcome to the DuDuPlus wiki!  
+
+#[Introduction](https://github.com/rainarch/DuDuPlus/wiki/Introduction-of-DuDuPlus) 
 
 # FAQ
 
